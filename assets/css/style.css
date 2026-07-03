@@ -69,6 +69,7 @@
 html {
   font-size: 16px;
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -79,6 +80,7 @@ body {
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.3s ease, color 0.3s ease;
   overflow-x: hidden;
+  position: relative;
 }
 
 a {
@@ -296,6 +298,8 @@ section {
   color: var(--color-text);
   font-size: 1.75rem;
   cursor: pointer;
+  flex-shrink: 0;
+  z-index: 1001;
 }
 
 /* Mobile Drawer */
