@@ -113,6 +113,26 @@
             color: rgba(255, 255, 255, 0.85) !important;
         }
 
+        .hero-split-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        @media (max-width: 360px) {
+            .hero-split-actions {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+            .hero-split-actions .btn {
+                width: 100%;
+                box-sizing: border-box;
+                text-align: center;
+            }
+        }
+
         /* Leaderboard Widget — Glassmorphism */
         .leaderboard-widget {
             background: rgba(10, 10, 10, 0.55);
@@ -560,6 +580,19 @@
             flex-wrap: wrap;
         }
 
+        @media (max-width: 360px) {
+            .cta-banner-h2-actions {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+            .cta-banner-h2-actions .btn {
+                width: 100%;
+                box-sizing: border-box;
+                text-align: center;
+            }
+        }
+
         .cta-corner {
             position: absolute;
             width: 40px;
@@ -656,7 +689,7 @@
                 <h1>DOMINATE<br>THE GRID</h1>
                 <p class="lead" style="margin-bottom: 2rem;">Experience hyper-realistic tactical combat in our
                     multi-level arena. Form your squad, check your corners, and climb the ranks.</p>
-                <div style="display: flex; gap: 1rem; justify-content: center; margin-bottom: 2rem;">
+                <div class="hero-split-actions">
                     <a href="book.html" class="btn btn-primary">Deploy Now</a>
                     <a href="services.html" class="btn btn-outline">Intel Briefing</a>
                 </div>
