@@ -20,14 +20,23 @@
         }
 
         .page-header {
-            padding: 8rem 2rem 4rem;
+            padding: 10rem 2rem 6rem;
             text-align: center;
-            border-bottom: 1px solid var(--color-border);
+            background: linear-gradient(180deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.85) 100%), url('assets/images/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            border-bottom: 2px solid var(--color-primary);
         }
 
         .page-header h1 {
-            color: var(--color-primary);
+            color: #FFFFFF;
+            text-shadow: 0 0 15px rgba(255, 59, 59, 0.8);
             margin-bottom: 1rem;
+        }
+
+        .page-header p.lead {
+            color: rgba(255,255,255,0.8);
         }
 
         .wizard-container {
@@ -329,9 +338,9 @@
             <ul class="nav-menu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="home2.html" class="nav-link">Home 2</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
                 <li><a href="services.html" class="nav-link">Services</a></li>
                 <li><a href="packages.html" class="nav-link">Packages</a></li>
-                <li><a href="about.html" class="nav-link">About</a></li>
                 <li><a href="blog.html" class="nav-link">Blog</a></li>
                 <li><a href="book.html" class="nav-link active">Book Now</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
@@ -356,9 +365,9 @@
         <div class="drawer-menu">
             <a href="index.html" class="drawer-link">Home</a>
             <a href="home2.html" class="drawer-link">Home 2</a>
+            <a href="about.html" class="drawer-link">About</a>
             <a href="services.html" class="drawer-link">Services</a>
             <a href="packages.html" class="drawer-link">Packages</a>
-            <a href="about.html" class="drawer-link">About</a>
             <a href="blog.html" class="drawer-link">Blog</a>
             <a href="book.html" class="drawer-link" style="color: var(--color-primary);">Book Now</a>
             <a href="contact.html" class="drawer-link">Contact</a>
@@ -407,19 +416,19 @@
                     <h3 style="margin-bottom: 2rem; text-align: center;">SELECT YOUR COMBAT MODE</h3>
                     <div class="mission-grid">
                         <div class="mission-card selected" onclick="selectMission(this, 'Standard Combat', 30)">
-                            <i class="ph ph-crosshair mission-icon"></i>
+                            <i class="ph ph-target mission-icon"></i>
                             <h4>Standard Combat</h4>
                             <p style="font-size: 0.85rem; color: var(--color-text-muted);">30 Min • Free-for-all</p>
                             <span class="price-label">From $30/pp</span>
                         </div>
                         <div class="mission-card" onclick="selectMission(this, 'Team Deathmatch', 35)">
-                            <i class="ph ph-users-three mission-icon"></i>
+                            <i class="ph ph-shield-chevron mission-icon"></i>
                             <h4>Team Deathmatch</h4>
                             <p style="font-size: 0.85rem; color: var(--color-text-muted);">45 Min • Squad v Squad</p>
                             <span class="price-label">From $35/pp</span>
                         </div>
                         <div class="mission-card" onclick="selectMission(this, 'VIP Arena', 45)">
-                            <i class="ph ph-crown mission-icon"></i>
+                            <i class="ph ph-sword mission-icon"></i>
                             <h4>Special Package</h4>
                             <p style="font-size: 0.85rem; color: var(--color-text-muted);">60 Min • Private Arena</p>
                             <span class="price-label">From $45/pp</span>

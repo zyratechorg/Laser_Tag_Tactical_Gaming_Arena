@@ -18,15 +18,21 @@
         .page-header {
             padding: 10rem 2rem 6rem;
             text-align: center;
-            background: var(--color-bg);
+            background: linear-gradient(180deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.85) 100%), url('assets/images/about-arena.jpg');
+            background-size: cover;
+            background-position: center;
             position: relative;
-            border-bottom: 1px solid var(--color-border);
+            border-bottom: 2px solid var(--color-primary);
         }
 
         .page-header h1 {
-            color: var(--color-primary);
-            text-shadow: 0 0 10px rgba(255, 59, 59, 0.3);
+            color: #FFFFFF;
+            text-shadow: 0 0 15px rgba(255, 59, 59, 0.8);
             margin-bottom: 1rem;
+        }
+
+        .page-header p.lead {
+            color: rgba(255,255,255,0.8);
         }
 
         .stats-strip {
@@ -261,9 +267,9 @@
             <ul class="nav-menu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="home2.html" class="nav-link">Home 2</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
                 <li><a href="services.html" class="nav-link">Services</a></li>
                 <li><a href="packages.html" class="nav-link">Packages</a></li>
-                <li><a href="about.html" class="nav-link active">About</a></li>
                 <li><a href="blog.html" class="nav-link">Blog</a></li>
                 <li><a href="book.html" class="nav-link">Book Now</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
@@ -288,9 +294,9 @@
         <div class="drawer-menu">
             <a href="index.html" class="drawer-link">Home</a>
             <a href="home2.html" class="drawer-link">Home 2</a>
+            <a href="about.html" class="drawer-link" style="color: var(--color-primary);">About</a>
             <a href="services.html" class="drawer-link">Services</a>
             <a href="packages.html" class="drawer-link">Packages</a>
-            <a href="about.html" class="drawer-link" style="color: var(--color-primary);">About</a>
             <a href="blog.html" class="drawer-link">Blog</a>
             <a href="book.html" class="drawer-link">Book Now</a>
             <a href="contact.html" class="drawer-link">Contact</a>
@@ -313,7 +319,7 @@
     </header>
 
     <!-- STORY & SPECS -->
-    <section class="container fade-in-up">
+    <section class="container fade-in-up" style="margin-top: 4rem; margin-bottom: 4rem;">
         <div class="story-specs-layout">
             <div>
                 <h2>THE MISSION</h2>

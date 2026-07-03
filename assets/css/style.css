@@ -40,11 +40,11 @@
   --color-bg: #FFFFFF;
   --color-surface: #F2F2F2;
   --color-text: #0A0A0A;
-  --color-text-muted: #444444;
+  --color-text-muted: #222222;
   --color-primary: #FF3B3B;
   --color-secondary: #008056;
   --color-accent: #FFD600;
-  --color-border: #E0E0E0;
+  --color-border: #D1D1D1;
 }
 
 [data-theme="dark"] {
@@ -472,6 +472,10 @@ section {
   flex-grow: 1;
   display: flex;
   flex-direction: column;
+}
+
+.card-body p {
+  flex-grow: 1;
 }
 
 .card-footer {
